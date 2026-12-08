@@ -1,0 +1,2 @@
+# Codex instructions
+Preserve offline synthetic demonstration and explicit simulation labels. Never add actual delivery, credentials, personal data, or live integrations without explicit authorization. Keep suppression and approval guards and regression tests. Maintain honest metrics, accessible responsive design, documentation and audit export. Validate before deployment. Production integrations must use server-side security and consent checks. Do not represent the demo as live AI or real performance evidence.
